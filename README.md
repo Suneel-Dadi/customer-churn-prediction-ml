@@ -77,10 +77,7 @@ Customers in the test dataset are classified into:
 ## Model Performance
 <img width="1600" height="678" alt="03_model_performance png" src="https://github.com/user-attachments/assets/ce0e3905-5b21-4ff2-8f0a-4c51bf695b8c" />
 
-## Customer Recommendation
-<img width="1600" height="764" alt="04_customer_recommendation png" src="https://github.com/user-attachments/assets/c023d915-d534-4670-9f87-9c3718549a6a" />
-
-## How to Run
+## Run
 
 Clone the repository:
 
