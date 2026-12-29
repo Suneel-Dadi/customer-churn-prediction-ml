@@ -1,4 +1,4 @@
-@'
+
 # Customer Churn Prediction and Risk Segmentation System
 
 ## Project Overview
