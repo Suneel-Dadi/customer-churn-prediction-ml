@@ -54,6 +54,26 @@ Customers in the test dataset are classified into:
 - Individual customer risk analysis
 - Retention recommendations
 
+## Dashboard Screenshots
+
+### Dashboard Overview
+![Dashboard Overview](01_dashboard_overview.png.jpeg)
+
+### High Risk Customer Segmentation
+![High Risk](02_high_risk_segmentation.png.jpeg)
+
+### Medium Risk Customer Segmentation
+![Medium Risk](1.%2002_medium_risk_segmentation.png.jpeg)
+
+### Low Risk Customer Segmentation
+![Low Risk](02_low_risk_segmentation.png.jpeg)
+
+### Model Performance
+![Model Performance](03_model_performance.png.jpeg)
+
+### Customer Recommendation
+![Customer Recommendation](04_customer_recommendation.png.jpeg)
+
 ## How to Run
 
 Clone the repository:
