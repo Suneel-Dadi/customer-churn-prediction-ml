@@ -55,24 +55,30 @@ Customers in the test dataset are classified into:
 - Retention recommendations
 
 ## Dashboard Screenshots
+## Customer Churn Prediction Dashboard
+<img width="1600" height="850" alt="01_dashboard_overview png" src="https://github.com/user-attachments/assets/6d2d7007-d18b-41ab-9c86-c60ba09206f2" />
+<img width="1600" height="772" alt="01_dashboard_overview png 2" src="https://github.com/user-attachments/assets/07f515de-b6ad-4c4a-bbb7-c761d4c3cfdd" />
 
-### Dashboard Overview
-![Dashboard Overview](01_dashboard_overview.png.jpeg)
+## Customer Risk Segmentation
+<img width="1600" height="770" alt="02_risk_segmentation png" src="https://github.com/user-attachments/assets/566987ec-6c16-4fd1-813f-0baca9ab3064" />
 
-### High Risk Customer Segmentation
-![High Risk](02_high_risk_segmentation.png.jpeg)
+##Machine Learning Model Performance
+<img width="1600" height="678" alt="03_model_performance png" src="https://github.com/user-attachments/assets/5e3670f8-3a7b-4b15-b200-eabe2e727eac" />
 
-### Medium Risk Customer Segmentation
-![Medium Risk](1.%2002_medium_risk_segmentation.png.jpeg)
+## low risk 
+<img width="1600" height="763" alt="02_low__risk_segmentation png" src="https://github.com/user-attachments/assets/a8bc9927-22ff-4fe0-9c0c-852584d065c2" />
 
-### Low Risk Customer Segmentation
-![Low Risk](02_low_risk_segmentation.png.jpeg)
+## Medium Risk
+<img width="1600" height="772" alt="1  02_medium_risk_segmentation png" src="https://github.com/user-attachments/assets/71a6e461-6e9a-4bfb-8ee5-f73aa32ece0e" />
 
-### Model Performance
-![Model Performance](03_model_performance.png.jpeg)
+## High Risk
+<img width="1600" height="761" alt="02_high__risk_segmentation png" src="https://github.com/user-attachments/assets/27525b14-ff49-4437-97f8-3d64e7aad54b" />
 
-### Customer Recommendation
-![Customer Recommendation](04_customer_recommendation.png.jpeg)
+## Model Performance
+<img width="1600" height="678" alt="03_model_performance png" src="https://github.com/user-attachments/assets/ce0e3905-5b21-4ff2-8f0a-4c51bf695b8c" />
+
+## Customer Recommendation
+<img width="1600" height="764" alt="04_customer_recommendation png" src="https://github.com/user-attachments/assets/c023d915-d534-4670-9f87-9c3718549a6a" />
 
 ## How to Run
 
