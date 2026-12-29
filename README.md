@@ -1,10 +1,11 @@
-
 # Customer Churn Prediction and Risk Segmentation System
 
 ## Project Overview
+
 This project uses machine learning to analyze telecom customer data, predict customer churn, identify high-risk customers, and provide rule-based retention recommendations through an interactive Streamlit dashboard.
 
 ## Project Objectives
+
 - Data cleaning and preprocessing
 - Exploratory Data Analysis (EDA)
 - Customer churn analysis
@@ -16,6 +17,7 @@ This project uses machine learning to analyze telecom customer data, predict cus
 - Interactive Streamlit dashboard
 
 ## Technologies Used
+
 - Python
 - Pandas
 - NumPy
@@ -25,6 +27,7 @@ This project uses machine learning to analyze telecom customer data, predict cus
 - Streamlit
 
 ## Machine Learning Models
+
 1. Logistic Regression
 2. Random Forest Classifier
 
@@ -36,12 +39,14 @@ This project uses machine learning to analyze telecom customer data, predict cus
 | Random Forest | 76.93% | 55.88% | 62.30% | 58.91% |
 
 ## Risk Segmentation
+
 Customers in the test dataset are classified into:
 - Low Risk
 - Medium Risk
 - High Risk
 
 ## Dashboard Features
+
 - Total customer overview
 - Churn rate analysis
 - Risk segment distribution
@@ -51,7 +56,39 @@ Customers in the test dataset are classified into:
 
 ## How to Run
 
+Clone the repository:
+
+```bash
+git clone https://github.com/Suneel-Dadi/customer-churn-prediction-ml.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd customer-churn-prediction-ml
+```
+
 Install dependencies:
 
 ```bash
 pip install -r requirements.txt
+```
+
+Run the Streamlit dashboard:
+
+```bash
+streamlit run src/app.py
+```
+
+## Project Limitations
+
+- Model performance can be improved through hyperparameter tuning.
+- Risk thresholds are initial illustrative thresholds.
+- Retention recommendations use rule-based logic.
+- Risk segmentation currently covers the test dataset.
+
+## Author
+
+**Suneel Dadi**
+
+GitHub: https://github.com/Suneel-Dadi
